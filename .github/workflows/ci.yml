@@ -24,8 +24,8 @@ jobs:
       - name: Install Dependencies
         run: npm ci
 
+      - name: Build React Application
+        run: npm run build
+
       - name: Print Start Message
         run: echo "React CI Workflow Started"
-
-              - name: Build React Application
-        run: npm run build
