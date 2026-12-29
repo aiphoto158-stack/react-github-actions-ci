@@ -7,7 +7,7 @@ on:
 
   workflow_dispatch:
 
-  jobs:
+jobs:
   first-job:
     name: First CI Job
     runs-on: ubuntu-latest
