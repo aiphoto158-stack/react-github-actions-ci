@@ -27,5 +27,8 @@ jobs:
       - name: Build React Application
         run: npm run build
 
+      - name: Run React Tests
+        run: npm test
+
       - name: Print Start Message
         run: echo "React CI Workflow Started"
